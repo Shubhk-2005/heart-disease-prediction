@@ -77,4 +77,4 @@ To run this notebook locally, ensure you have Python installed, then follow thes
 
 ## Author
 
-- Shubham Khilari & Rach
+- Shubham Khilari & Racheal kodiyan
